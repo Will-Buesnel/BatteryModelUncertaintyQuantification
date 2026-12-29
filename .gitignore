@@ -1,7 +1,7 @@
 data/*
 outputs/*
-!data/.gitkeep
-!outputs/.gitkeep
+!data/placeholder.gitkeep
+!outputs/placeholder.gitkeep
 
 # Python
 __pycache__/
