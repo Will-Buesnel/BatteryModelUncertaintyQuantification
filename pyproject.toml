@@ -1,0 +1,11 @@
+# This file helps with using an organised file structure. It also makes using HPC easier incase I need to use HPC; if so, I can easily port my repo onto the computer using setuptools.
+# I've used it before in an MDM project and that worked pretty good.
+# build system allows the repo to be built as a package, therefore allowing me to write code in different folders that can still access each other.
+
+[build-system]
+requires=["setuptools>61"]
+build-backend=["setuptools.build_meta"]
+
+[project]
+name = "BatteryModelUncerQuant"
+version = "0.0.1"

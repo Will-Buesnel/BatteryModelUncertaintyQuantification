@@ -1,0 +1,14 @@
+name: WillsProject
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - jax
+  - diffrax
+  - tqdm
+  - pip
+  - pip:
+      - -e . # installs the package in the current directory in editable mode
