@@ -1,4 +1,4 @@
-name: WillsProject
+name: WillsDissEnv
 channels:
   - conda-forge
 dependencies:
