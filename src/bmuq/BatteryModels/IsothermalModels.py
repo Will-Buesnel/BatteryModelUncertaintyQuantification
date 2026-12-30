@@ -1,7 +1,7 @@
 """ Isothermal Battery Models. The scope for this dissertation is to start with no temperature, as it adds loads of dimensionality/
 Models of differing rc pairs is however fair game, hence this file. """
 
-from BatteryUncertaintyQuantification.BatteryModels.BaseModel import BaseModel
+from .BaseModels import BaseModel
 from typing import Callable
 import jax.numpy as jnp
 import diffrax
